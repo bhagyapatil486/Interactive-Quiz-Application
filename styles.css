@@ -1,0 +1,359 @@
+/* Page */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f1f5f9;
+    margin: 0;
+    padding: 40px 20px;
+    color: #1e293b;
+}
+
+/* Main Exam Panel */
+.container {
+    max-width: 750px;
+    margin: auto;
+    background: #ffffff;
+    border: 1px solid #dbe4ee;
+    border-radius: 12px;
+    padding: 35px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #0f172a;
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+h2 {
+    color: #0f172a;
+    font-size: 24px;
+    line-height: 1.5;
+}
+
+/* Input */
+input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+input[type="text"]:focus {
+    outline: none;
+    border-color: #1e40af;
+}
+
+/* Buttons */
+button {
+    padding: 12px 18px;
+    border: none;
+    border-radius: 6px;
+    background: #1e40af;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* Question Number */
+#question-count {
+    background: #eff6ff;
+    border-left: 4px solid #1e40af;
+    padding: 10px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Question */
+#question {
+    margin-bottom: 20px;
+}
+
+/* Options */
+.option-btn {
+    width: 100%;
+    text-align: left;
+    margin: 10px 0;
+    padding: 14px;
+    background: white;
+    color: #0f172a;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.option-btn:hover {
+    background: #f8fafc;
+    border-color: #1e40af;
+}
+
+/* Correct Answer */
+.correct {
+    background: #dcfce7 !important;
+    border-color: #16a34a !important;
+    color: #166534 !important;
+}
+
+/* Wrong Answer */
+.wrong {
+    background: #fee2e2 !important;
+    border-color: #dc2626 !important;
+    color: #991b1b !important;
+}
+
+/* Feedback */
+#feedback {
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+/* Score Panel */
+#score {
+    margin-top: 20px;
+    padding: 10px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* Best Score */
+#best-score {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: 600;
+    color: #1e40af;
+}
+
+/* ==================================
+   RESULT REPORT CARD
+================================== */
+
+.report-card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.report-card h2 {
+    margin-bottom: 25px;
+    color: #0f172a;
+}
+
+/* Circular Percentage */
+
+.score-circle {
+    width: 190px;
+    height: 190px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    position: relative;
+
+    background:
+        conic-gradient(
+            #4f46e5 var(--percentage),
+            #e5e7eb 0deg
+        );
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.score-circle::before {
+    content: "";
+    position: absolute;
+    width: 140px;
+    height: 140px;
+    background: white;
+    border-radius: 50%;
+}
+
+.score-circle span {
+    position: relative;
+    z-index: 1;
+    font-size: 34px;
+    font-weight: bold;
+    color: #4f46e5;
+}
+
+/* Statistics */
+
+.report-details {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
+
+.detail-box {
+    flex: 1;
+    background: #f8fafc;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.detail-box h3 {
+    margin: 0;
+    color: #4f46e5;
+    font-size: 30px;
+}
+
+.detail-box p {
+    margin-top: 8px;
+    color: #64748b;
+    font-weight: 600;
+}
+
+/* Candidate Details */
+
+#result {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 15px;
+    line-height: 2;
+    font-size: 16px;
+}
+
+/* Button */
+
+.report-card button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 14px;
+    background: #4f46e5;
+    border-radius: 8px;
+}
+
+.report-card button:hover {
+    background: #4338ca;
+}
+
+/* Dark Mode Support */
+
+.dark-mode .report-card {
+    background: #1e293b;
+}
+
+.dark-mode .score-circle::before {
+    background: #1e293b;
+}
+
+.dark-mode .detail-box {
+    background: #334155;
+    border-color: #475569;
+}
+
+.dark-mode .detail-box p {
+    color: #cbd5e1;
+}
+
+.dark-mode #result {
+    background: #334155;
+    border-color: #475569;
+}
+
+/* =====================
+   FULL DARK MODE
+===================== */
+
+.dark-mode {
+    background: #0f172a;
+    color: #ffffff;
+}
+
+.dark-mode .container {
+    background: #1e293b;
+    border-color: #334155;
+}
+
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode p,
+.dark-mode #question,
+.dark-mode #score,
+.dark-mode #feedback {
+    color: #ffffff;
+}
+
+.dark-mode h1 {
+    border-bottom-color: #475569;
+}
+
+.dark-mode input[type="text"] {
+    background: #334155;
+    color: white;
+    border: 1px solid #475569;
+}
+
+.dark-mode input[type="text"]::placeholder {
+    color: #cbd5e1;
+}
+
+.dark-mode #question-count {
+    background: #334155;
+    border-left: 4px solid #60a5fa;
+    color: white;
+}
+
+.dark-mode .option-btn {
+    background: #334155;
+    color: white;
+    border: 1px solid #475569;
+}
+
+.dark-mode .option-btn:hover {
+    background: #475569;
+}
+
+.dark-mode #score {
+    background: #334155;
+    border-color: #475569;
+}
+
+.dark-mode .theme-btn {
+    color: white;
+}
+
+/* Correct Answer */
+
+.dark-mode .correct {
+    background: #14532d !important;
+    border-color: #22c55e !important;
+    color: #dcfce7 !important;
+}
+
+/* Wrong Answer */
+
+.dark-mode .wrong {
+    background: #7f1d1d !important;
+    border-color: #ef4444 !important;
+    color: #fee2e2 !important;
+}
+
+/* ==========================
+   HIDE UNUSED SCREENS
+========================== */
+
+.hidden {
+    display: none !important;
+}
